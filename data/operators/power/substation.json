@@ -4334,18 +4334,6 @@
       }
     },
     {
-      "displayName": "enwor",
-      "id": "enwor-26c4cf",
-      "locationSet": {
-        "include": ["de-nw.geojson"]
-      },
-      "tags": {
-        "operator": "enwor",
-        "operator:wikidata": "Q1450647",
-        "power": "substation"
-      }
-    },
-    {
       "displayName": "EPB",
       "id": "epb-bcfc45",
       "locationSet": {
@@ -9297,6 +9285,11 @@
       "locationSet": {
         "include": ["de-nw.geojson"]
       },
+      "matchNames": [
+        "enwor",
+        "enwor netz",
+        "enwor netz gmbh"
+      ],
       "tags": {
         "operator": "Regionetz",
         "operator:wikidata": "Q133566977",
