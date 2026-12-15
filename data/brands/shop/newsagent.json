@@ -191,17 +191,6 @@
       }
     },
     {
-      "displayName": "Ruch",
-      "id": "ruch-4bc172",
-      "locationSet": {"include": ["pl"]},
-      "tags": {
-        "brand": "Ruch",
-        "brand:wikidata": "Q1260314",
-        "name": "Ruch",
-        "shop": "newsagent"
-      }
-    },
-    {
       "displayName": "Świat Prasy",
       "id": "swiatprasy-4bc172",
       "locationSet": {"include": ["pl"]},

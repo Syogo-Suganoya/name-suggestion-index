@@ -13,7 +13,8 @@
         "^მარკეტი( \\(market\\))?"
       ],
       "named": [
-        "^(777|bp|esso|exxon|independent|mobil|shell)$"
+        "^(777|bp|esso|exxon|independent|mobil|shell)$",
+        "^ruch$"
       ]
     }
   },
@@ -168,17 +169,6 @@
         "brand": "R-Kioski",
         "brand:wikidata": "Q1571400",
         "name": "R-Kioski",
-        "shop": "kiosk"
-      }
-    },
-    {
-      "displayName": "Ruch",
-      "id": "ruch-5bd120",
-      "locationSet": {"include": ["pl"]},
-      "tags": {
-        "brand": "Ruch",
-        "brand:wikidata": "Q1260314",
-        "name": "Ruch",
         "shop": "kiosk"
       }
     },
