@@ -8616,6 +8616,21 @@
       }
     },
     {
+      "displayName": "Pampanga I Electric Cooperative, Inc.",
+      "id": "pampangaielectriccooperativeinc-851165",
+      "locationSet": {"include": ["ph"]},
+      "matchNames": [
+        "pampanga 1 electric cooperative, inc.",
+        "pelco 1"
+      ],
+      "tags": {
+        "operator": "Pampanga I Electric Cooperative, Inc.",
+        "operator:short": "PELCO I",
+        "operator:wikidata": "Q141585765",
+        "power": "substation"
+      }
+    },
+    {
       "displayName": "Panola-Harrison Electric Cooperative",
       "id": "panolaharrisonelectriccooperative-8a9f51",
       "locationSet": {
