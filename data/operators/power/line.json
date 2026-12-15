@@ -7170,6 +7170,21 @@
       }
     },
     {
+      "displayName": "Pampanga I Electric Cooperative, Inc.",
+      "id": "pampangaielectriccooperativeinc-53cceb",
+      "locationSet": {"include": ["ph"]},
+      "matchNames": [
+        "pampanga 1 electric cooperative, inc.",
+        "pelco 1"
+      ],
+      "tags": {
+        "operator": "Pampanga I Electric Cooperative, Inc.",
+        "operator:short": "PELCO I",
+        "operator:wikidata": "Q141585765",
+        "power": "line"
+      }
+    },
+    {
       "displayName": "Pampanga III Electric Cooperative, Inc.",
       "id": "pampangaiiielectriccooperativeinc-53cceb",
       "locationSet": {"include": ["ph"]},
